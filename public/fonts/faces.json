@@ -1,0 +1,38 @@
+[
+ {
+  "family": "Archivo",
+  "weight": "400",
+  "file": "archivo-400.woff2",
+  "size": "34.1"
+ },
+ {
+  "family": "Archivo",
+  "weight": "500",
+  "file": "archivo-500.woff2",
+  "size": "34.1"
+ },
+ {
+  "family": "Archivo",
+  "weight": "600",
+  "file": "archivo-600.woff2",
+  "size": "34.1"
+ },
+ {
+  "family": "Archivo",
+  "weight": "700",
+  "file": "archivo-700.woff2",
+  "size": "34.1"
+ },
+ {
+  "family": "IBM Plex+Mono",
+  "weight": "400",
+  "file": "plex-400.woff2",
+  "size": "14.3"
+ },
+ {
+  "family": "IBM Plex+Mono",
+  "weight": "500",
+  "file": "plex-500.woff2",
+  "size": "14.6"
+ }
+]

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "siteId": "c0bkytqzocvcwaxn",
+  "name": "veto-corporate",
+  "kind": "react-vite",
+  "devCommand": "vite",
+  "buildCommand": "vite build",
+  "outputDir": "dist",
+  "entry": "index.html",
+  "createdBy": "accio-site-builder",
+  "createdAt": "2026-12-05T10:24:47.158Z",
+  "siteIdSyncStatus": "synced",
+  "installedAt": "2026-12-05T11:40:52.031Z",
+  "databaseUrl": ""
+}
