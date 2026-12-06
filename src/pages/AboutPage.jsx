@@ -9,6 +9,7 @@ import {
 } from '../data/company.js';
 import CtaBand from '../components/common/CtaBand.jsx';
 import Reveal from '../components/common/Reveal.jsx';
+import { asset } from '../lib/asset.js';
 
 export default function AboutPage() {
   return (
@@ -50,7 +51,7 @@ export default function AboutPage() {
           <div className="split">
             <Reveal className="split__media">
               <img
-                src="/assets/images/front-desk.jpg"
+                src={asset('/assets/images/front-desk.jpg')}
                 alt="VETO reception desk with the company nameplate and product displays"
                 loading="lazy"
               />
@@ -209,6 +210,7 @@ export default function AboutPage() {
     </div>
   );
 }
+
 
 
 

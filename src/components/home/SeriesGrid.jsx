@@ -3,6 +3,7 @@ import { ArrowRight } from 'lucide-react';
 import { series } from '../../data/catalog.js';
 import SectionHeading from '../common/SectionHeading.jsx';
 import Reveal from '../common/Reveal.jsx';
+import { asset } from '../../lib/asset.js';
 
 export default function SeriesGrid({ limit = 8 }) {
   const items = series.filter((item) => item.slug !== 'other').slice(0, limit);
@@ -22,7 +23,7 @@ export default function SeriesGrid({ limit = 8 }) {
             <Reveal key={item.slug} delay={Math.min(i, 5) * 60}>
               <Link className="series-card" to={`/products?group=${item.slug}`}>
                 <div className="series-card__media">
-                  <img src={item.image} alt={`${item.name} — VETO product series`} loading="lazy" />
+                  <img src={asset(item.image)} alt={`${item.name} — VETO product series`} loading="lazy" />
                 </div>
                 <div className="series-card__body">
                   <span className="series-card__index">{String(i + 1).padStart(2, '0')}</span>

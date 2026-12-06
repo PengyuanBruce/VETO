@@ -7,6 +7,7 @@ import {
 } from '../data/company.js';
 import CtaBand from '../components/common/CtaBand.jsx';
 import Reveal from '../components/common/Reveal.jsx';
+import { asset } from '../lib/asset.js';
 
 const workshopImages = [
   {
@@ -123,7 +124,7 @@ export default function CapabilitiesPage() {
           <div className="cap-grid cap-grid--six">
             {workshopImages.map((image, i) => (
               <Reveal key={image.src} delay={i * 60} className="cap-tile">
-                <img src={image.src} alt={image.alt} loading="lazy" />
+                <img src={asset(image.src)} alt={image.alt} loading="lazy" />
                 <p className="cap-tile__caption caption">{image.caption}</p>
               </Reveal>
             ))}
@@ -159,7 +160,7 @@ export default function CapabilitiesPage() {
           <div className="qc-split">
             <Reveal className="qc-split__media">
               <img
-                src="/assets/images/cap-testing.jpg"
+                src={asset('/assets/images/cap-testing.jpg')}
                 alt="Power meter reading voltage, current, wattage and power factor during final testing"
                 loading="lazy"
               />
@@ -195,4 +196,5 @@ export default function CapabilitiesPage() {
     </div>
   );
 }
+
 

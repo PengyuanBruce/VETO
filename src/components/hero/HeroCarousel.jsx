@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
 import { heroSlides } from '../../data/company.js';
+import { asset } from '../../lib/asset.js';
 
 const HOLD_MS = 6500;
 
@@ -55,7 +56,7 @@ export default function HeroCarousel() {
             >
               <div className="hero__media">
                 <img
-                  src={item.image}
+                  src={asset(item.image)}
                   alt=""
                   loading={i === 0 ? 'eager' : 'lazy'}
                   fetchpriority={i === 0 ? 'high' : undefined}
@@ -105,7 +106,7 @@ export default function HeroCarousel() {
               <div className="hero__plates">
                 {slide.plates.map((plate) => (
                   <div key={plate.src} className="hero__plate">
-                    <img src={plate.src} alt={plate.alt} loading="eager" decoding="sync" />
+                    <img src={asset(plate.src)} alt={plate.alt} loading="eager" decoding="sync" />
                   </div>
                 ))}
               </div>

@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import SectionHeading from '../common/SectionHeading.jsx';
 import Reveal from '../common/Reveal.jsx';
+import { asset } from '../../lib/asset.js';
 
 const tiles = [
   {
@@ -71,7 +72,7 @@ export default function CapabilityBand() {
         <div className="cap-grid cap-grid--six">
           {tiles.map((tile, i) => (
             <Reveal key={tile.src} delay={i * 60} className="cap-tile">
-              <img src={tile.src} alt={tile.alt} loading="lazy" />
+              <img src={asset(tile.src)} alt={tile.alt} loading="lazy" />
               <p className="cap-tile__caption caption">{tile.caption}</p>
             </Reveal>
           ))}

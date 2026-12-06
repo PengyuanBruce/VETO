@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { company, story } from '../../data/company.js';
 import Reveal from '../common/Reveal.jsx';
+import { asset } from '../../lib/asset.js';
 
 const facts = [
   { value: company.facility, label: 'm² facility' },
@@ -17,7 +18,7 @@ export default function AboutSplit() {
         <div className="split">
           <Reveal className="split__media">
             <img
-              src="/assets/images/cap-design.jpg"
+              src={asset('/assets/images/cap-design.jpg')}
               alt="VETO engineer preparing a display housing drawing at a CAD workstation"
               loading="lazy"
             />
