@@ -85,7 +85,7 @@ export default function AboutPage() {
           <div className="cap-grid">
             <Reveal className="cap-tile">
               <img
-                src="/assets/images/assembly-line.jpg"
+                src={asset('/assets/images/assembly-line.jpg')}
                 alt="Operators assembling commercial displays on the VETO production line"
                 loading="lazy"
               />
@@ -93,7 +93,7 @@ export default function AboutPage() {
             </Reveal>
             <Reveal className="cap-tile">
               <img
-                src="/assets/images/aging.jpg"
+                src={asset('/assets/images/aging.jpg')}
                 alt="Display units powered on aging racks at the VETO factory"
                 loading="lazy"
               />
@@ -101,7 +101,7 @@ export default function AboutPage() {
             </Reveal>
             <Reveal className="cap-tile">
               <img
-                src="/assets/images/qc-packaging.jpg"
+                src={asset('/assets/images/qc-packaging.jpg')}
                 alt="Finished displays on racks beside export cartons"
                 loading="lazy"
               />
